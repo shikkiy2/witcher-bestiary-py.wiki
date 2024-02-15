@@ -5,7 +5,9 @@ Welcome to the Bestiary, where all the evil, malicious and devious Creatures are
     "Looks like a flower to me. A hideous, disgusting flower."
     - Blasco Tennerbe, last words
 
-    Some crimes are so terrible that they fill people with terror
+    
+***
+Some crimes are so terrible that they fill people with terror
     and offend the gods. The criminal's ill will and the cruelty of
     his deed conceive a curse that brings the archespore to life.
     The beast attacks innocent creatures hatefully,
