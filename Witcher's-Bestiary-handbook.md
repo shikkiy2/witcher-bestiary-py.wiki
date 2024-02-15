@@ -99,22 +99,26 @@ Cockatrice, also known as a skoffin and kurolishek, is an ornithosaur.
     can't say it's a lie, but it doesn't exactly convey the whole truth, either.
     - Lambert, witcher of the Wolf School
 
-    Botchling is a small creature, resembling a highly deformed fetus,
+    
+Botchling is a small creature, resembling a highly deformed fetus,
     created from the improper burial of unwanted,
     stillborn infants that preys on pregnant women. While hiding beneath beds,
     botchlings sap the expectant mother of strength and once she is completely
     defenseless it will latch on and directly feed off blood,
     killing both her and the unborn child.
 
-    As botchlings are born from improper burial rites and were unwanted,
+    
+As botchlings are born from improper burial rites and were unwanted,
     one can transform them into a lubberkin by performing the elven naming ritual,
     Aymm Rhoin, and giving them a proper burial beneath the family's threshold.
 
-    When threatened, botchlings turn into a bigger monster substantially
+    
+When threatened, botchlings turn into a bigger monster substantially
     rising in size and resembling a ghoul or alghoul
     when they grow spikes on their back.
 
-    Using Axii though will make them retract the spikes for a short time,
+    
+Using Axii though will make them retract the spikes for a short time,
     allowing one to safely strike them.
 
 
@@ -129,19 +133,22 @@ Cockatrice, also known as a skoffin and kurolishek, is an ornithosaur.
 "Now finish your soup, or a berserker'll come and swallow ye whole."
     -Loving mother scolding a child.
 
-    Werebears, or more commonly known as Berserkers,
+    
+Werebears, or more commonly known as Berserkers,
     are therianthropes who can transform into bears or half-bears.
     They are particularly famed on Isles,
     where they form an underground group called Vildkaarls.
 
-    Northern legends speak of men known as berserkers
+    
+Northern legends speak of men known as berserkers
     who transform into bears when overwhelmed by battle rage.
     In doing so, they lose all self-awareness and are driven by a bloodlust
     which they must satiate in order to return to human form.
     Few believe these blood-curdling tales, where the inhabitants usually
     treat even the least probable legends with the utmost gravity.
 
-    This indicates either that berserkers are in fact mere figments
+    
+This indicates either that berserkers are in fact mere figments
     of mead-sodden imaginations, or else that they have learned to hide their
     abilities from the rest of the islanders.
     The skalds' ballads indicate a berserker transformed in the heat of battle
@@ -157,7 +164,8 @@ Cockatrice, also known as a skoffin and kurolishek, is an ornithosaur.
     about the mass murders and massacres they have committed,
     we can only hope that no witcher will have to test this hypothesis.
 
-    Beyond the anatomical differences,
+    
+Beyond the anatomical differences,
     a berserker's bear form should be treated just like fighting a true-born Bear,
     save that these bears are much tougher, more relentless and harder to kill.
     If you have spent time improving your Igni sign,
@@ -179,6 +187,7 @@ Cockatrice, also known as a skoffin and kurolishek, is an ornithosaur.
     Igni
 
 # Basilisk
+
 Basilisk is a draconid which sometimes terrorizes communities.
     They have birdlike beaks, webbed wings, hooked talons, and crimson dewlaps.
 
@@ -187,7 +196,8 @@ Basilisk is a draconid which sometimes terrorizes communities.
     Let's hope the beast choked on his bones.
     - Gravestone inscription, Vizima cemetery.
 
-    Contrary to popular belief, basilisks cannot turn
+    
+Contrary to popular belief, basilisks cannot turn
     anything to stone with their gaze.
     That is small comfort, however, given that their acid,
     venom, claws and teeth provide them many other ways to kill.
@@ -225,7 +235,8 @@ Basilisk is a draconid which sometimes terrorizes communities.
     every other building on his block to ash."
     - Tarvix Sandoval, "Origins of Magic Arcana
 
-    Fire is the most destructive of the elements,
+    
+Fire is the most destructive of the elements,
     thus the aggressive lethality of the creature that embodies its essence
     should come as no surprise. Fire elementals are forged in complicated
     magic rituals for one purpose: destruction.
@@ -240,7 +251,8 @@ Basilisk is a draconid which sometimes terrorizes communities.
     When fighting a fire elemental one should thus strike from a distance,
     using frost-spewing and dimeritium bombs, for they will do it the most damage.
 
-    Fire elementals can use similar abilities to an earth elemental,
+    
+Fire elementals can use similar abilities to an earth elemental,
     with the key difference that fire enhances and empowers them.
     Being harmed by a fire elemental has effects beyond the immediate harm sustained,
     since they can light clothes and armor on fire.
@@ -261,16 +273,18 @@ Basilisk is a draconid which sometimes terrorizes communities.
     Aard
 
 # Earth Elemental
-"How to survive an encounter with an earth element?
+   "How to survive an encounter with an earth element?
     Simple. Run. Fast as you can."
     - Nino Murk, bounty hunter
 
-    Earth elementals are made of mud, clay, sand and rock dust clumped
+    
+Earth elementals are made of mud, clay, sand and rock dust clumped
     together with water and brought alive with magic. While seemingly slow
     and ponderous, there creatures are nevertheless dangerous and should
     be avoided at all costs.
 
-    Earth elementals can withstand a tremendous amount of punishment.
+    
+Earth elementals can withstand a tremendous amount of punishment.
     Due to their enormous mass they are virtually impossible to knock off balance.
     They do not bleed nor feel any pain from poison or even fire.
     They kill men with astonishing ease - whether by smashing them with their
@@ -279,7 +293,8 @@ Basilisk is a draconid which sometimes terrorizes communities.
     thus before combat one should prepare a full arsenal
     of bombs containing this ingredient.
 
-    Earth elementals are a test of strength and endurance.
+    
+Earth elementals are a test of strength and endurance.
     Even with a silver sword coated in elementa oil, earth elementals
     can resist impressive amounts of punishment before crumbling,
     while being able to dish out frighteningly powerful blows with their fists.
@@ -299,13 +314,15 @@ Basilisk is a draconid which sometimes terrorizes communities.
     then gathered up into an irregular sphere floating in front of the poet's head..."
     - The First Longing, a Tale Fantastic in All Ways.
 
-    A djinn is a powerful air spirit,
+    
+A djinn is a powerful air spirit,
     a condensation of the power of that element endowed
     with consciousness and character - the latter usually nasty.
     According to legend, djinn can grant even the most far-fetched wishes,
     though they do so very begrudgingly.
 
-    Unusually powerful mages can capture and tame these beings.
+    
+Unusually powerful mages can capture and tame these beings.
     The mage can then draw on its energy,
     using it to cast spells without having to call on Power from traditional sources.
     Only a sparse handful have managed this feat, however,
@@ -313,21 +330,24 @@ Basilisk is a draconid which sometimes terrorizes communities.
     To imprison a djinn and bend it to one's will,
     one must first weaken it - and that is no easy feat.
 
-    Fighting a djinn is extraordinarily difficult.
+    
+Fighting a djinn is extraordinarily difficult.
     They can fling off spells in an instant that the most accomplished
     human mages could never cast with years of preparation. What's more,
     by manipulating the element of air they can summon powerful storms,
     hurricanes, and gales. Luckily, as magic beings,
     they are vulnerable to silver - yet steel will do them no harm.
 
-    Fighting a djinn is about working quickly,
+    
+Fighting a djinn is about working quickly,
     and not something a witcher should attempt without good cause, or good pay.
     If you must face a djinn, dimeritium bombs are too useful to go without,
     giving a witcher the chance to close the distance without being frozen,
     burned, or electrocuted. Djinn can teleport short distances to escape harm,
     even after being affected by dimeritium bombs.
 
-    A witcher must be able to quickly react to this and continue to pressure the djinn,
+    
+A witcher must be able to quickly react to this and continue to pressure the djinn,
     using additional bombs as necessary to continue suppressing spells.
 
 
