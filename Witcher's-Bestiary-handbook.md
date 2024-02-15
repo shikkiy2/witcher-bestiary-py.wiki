@@ -5,8 +5,6 @@ Welcome to the Bestiary, where all the evil, malicious and devious Creatures are
     "Looks like a flower to me. A hideous, disgusting flower."
     - Blasco Tennerbe, last words
 
-    
-***
 Some crimes are so terrible that they fill people with terror
     and offend the gods. The criminal's ill will and the cruelty of
     his deed conceive a curse that brings the archespore to life.
@@ -32,21 +30,24 @@ According to popular belief, archespores are cursed plants
     is the yellow archespore, whose strength is similar to that of its
     green-colored-cousins.
 
-    Regardless of color,
+    
+Regardless of color,
     all archespores fight using similar methods:
     attacking with powerful, jaw-like leaves. If their victim is out of reach,
     they can also spray caustic acid which if it makes any contact whatsoever
     with the skin, can provoke a reaction similar to that
     caused by severe poisoning.
 
-    Like other plants, all archespores are extremely
+    
+Like other plants, all archespores are extremely
     vulnerable to fire, which is one of the most
     effective methods of fighting them. Silver also works well,
     as does any sort of shock wave. Archespores do not like strong vibrations,
     which cause them to flee underground at once. Due to the nature of their origins,
     oil damaging to cursed beings can also be useful against them.
 
-    rchespores have several deadly techniques in killing those who come too close.
+    
+Archespores have several deadly techniques in killing those who come too close.
     From a distance, they shoot a poisonous venom
     that not only causes substantial damage, but will sap your energy.
     Their pods can explode, releasing poison.
