@@ -13,14 +13,15 @@ Some crimes are so terrible that they fill people with terror
     The beast attacks innocent creatures hatefully,
     trying to take vengeance until justice is done.
 
-    Archespores look like gigantic, aesthetically unpleasing flowers
+Archespores look like gigantic, aesthetically unpleasing flowers
     with some of the traits of exceptionally cruel and bloodthirsty sundews.
     They are, however, far more dangerous that even the most colossal sundew.
     Their peculiar appearance makes them practically impossible
     to discern amidsts other plants. By the time one draws close enough
     to realize what they are, it is often too late to flee.
 
-    According to popular belief, archespores are cursed plants
+    
+According to popular belief, archespores are cursed plants
     grown in soil fertilized by the blood of the dying.
     They are most often found in places which in the past saw pogroms,
     bloody rituals or cruel murders Four types of archespore have been
